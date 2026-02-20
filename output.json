@@ -1,0 +1,207 @@
+[
+  {
+    "raw_query": "bhai ek accha sa 43 inch 4K LED smart tv chahiye 20000 ke andar Samsung ya LG",
+    "script": "Latin",
+    "language": "Hinglish (Hindi written in Latin/Roman script, mixed with English technical terms)",
+    "translated": "Brother, I need a nice 43 inch 4K LED smart TV within 20000, Samsung or LG",
+    "product": "Smart TV",
+    "category": "Consumer Electronics",
+    "specifications": {
+      "screen_size_inches": 43,
+      "resolution": "4K",
+      "display_type": "LED",
+      "smart_tv": true
+    },
+    "preferred_brands": ["Samsung", "LG"],
+    "price_upper_limit_INR": 20000,
+    "buying_intent": "high",
+    "buyer_persona": "value-conscious consumer looking for a specific product with defined specs and brand preference",
+    "emotional_tone": "friendly, casual, conversational ('bhai' = brother suggests informal trust-seeking tone)",
+    "urgency": "moderate",
+    "decision_stage": "consideration — has narrowed down specs and brand options, likely close to purchase",
+    "channel_hint": "likely B2C retail"
+  },
+  {
+    "raw_query": "50 rupaye wala chandan agarbatti 20 stick box wholesale 1000 boxes",
+    "script": "Latin",
+    "language": "Hinglish (Hindi written in Latin/Roman script, mixed with English trade terms)",
+    "translated": "Sandalwood incense sticks, box of 20 sticks priced at 50 rupees each, wholesale order of 1000 boxes",
+    "product": "Sandalwood Incense Sticks (Chandan Agarbatti)",
+    "category": "Pooja / Religious Supplies / Aromatics",
+    "specifications": {
+      "fragrance": "Sandalwood (Chandan)",
+      "sticks_per_box": 20,
+      "price_per_box_INR": 50
+    },
+    "quantity": "1000 boxes",
+    "total_order_value_estimate_INR": 50000,
+    "buying_intent": "very high — clear wholesale purchase intent",
+    "buyer_persona": "B2B wholesale buyer, likely a retailer or distributor",
+    "emotional_tone": "transactional, no-frills, businesslike",
+    "urgency": "high",
+    "decision_stage": "purchase-ready — spec and quantity already defined",
+    "channel_hint": "B2B wholesale"
+  },
+  {
+    "raw_query": "20000 रुपये से कम में 43 इंच 4K LED स्मार्ट टीवी चाहिए",
+    "script": "Devanagari",
+    "language": "Hindi",
+    "translated": "I want a 43 inch 4K LED Smart TV for less than 20000 rupees",
+    "product": "Smart TV",
+    "category": "Consumer Electronics",
+    "specifications": {
+      "screen_size_inches": 43,
+      "resolution": "4K",
+      "display_type": "LED",
+      "smart_tv": true
+    },
+    "price_upper_limit_INR": 20000,
+    "buying_intent": "high",
+    "buyer_persona": "Hindi-native speaker, budget-conscious consumer with clear specs — likely Tier 2/3 city buyer comfortable in Hindi",
+    "emotional_tone": "direct, matter-of-fact",
+    "urgency": "moderate",
+    "decision_stage": "consideration — knows specs, looking for options within budget",
+    "channel_hint": "B2C retail"
+  },
+  {
+    "raw_query": "FLIR E8-XT thermal imaging camera 320x240 IR resolution MSX enhancement -20 to 550 degree range",
+    "script": "Latin",
+    "language": "English",
+    "translated": "N/A — already in English",
+    "product": "Thermal Imaging Camera",
+    "brand": "FLIR",
+    "model": "E8-XT",
+    "category": "Industrial / Scientific Instruments",
+    "specifications": {
+      "IR_resolution": "320x240",
+      "technology": "MSX enhancement",
+      "temperature_range_celsius": "-20 to 550"
+    },
+    "buying_intent": "very high — extremely specific model and spec query, likely procurement-stage",
+    "buyer_persona": "industrial/technical professional or procurement officer — highly informed, non-price-sensitive in query",
+    "emotional_tone": "purely technical, zero emotion, objective",
+    "urgency": "unclear but high specificity suggests active procurement",
+    "decision_stage": "purchase-ready — product already identified, likely price/availability check",
+    "channel_hint": "B2B industrial / instrumentation vendor"
+  },
+  {
+    "raw_query": "sonamasoori steam rice 6 months old 1000 to 1100 rupees 50 kg bag wholesaler",
+    "script": "Latin",
+    "language": "English (with Indian product terminology — 'Sona Masoori' is a rice variety name)",
+    "translated": "N/A — already in English",
+    "product": "Sona Masoori Steam Rice",
+    "category": "Food Grains / Staples",
+    "specifications": {
+      "rice_variety": "Sona Masoori",
+      "processing": "Steam",
+      "age_of_rice_months": 6,
+      "bag_size_kg": 50
+    },
+    "price_range_INR": {
+      "lower": 1000,
+      "upper": 1100
+    },
+    "buying_intent": "very high — wholesale B2B purchase with tight price range",
+    "buyer_persona": "wholesale buyer, likely a grocery distributor, hotel/restaurant procurement, or retail grain dealer",
+    "emotional_tone": "analytical, price-sensitive, businesslike",
+    "urgency": "high",
+    "decision_stage": "purchase-ready — all specs defined including age of rice which is a quality indicator",
+    "channel_hint": "B2B wholesale / agri-commodity"
+  },
+  {
+    "raw_query": "કંથરાઈ ઈટ મલશે",
+    "script": "Gujarati",
+    "language": "Gujarati",
+    "translated": "Will Kantharai (a village/place name) bricks be available? — roughly: 'Will I get Kantharai bricks?'",
+    "note": "Ambiguous — 'Kantharai' could refer to a local brand, place of origin, or type of brick. 'Eet' = brick in Gujarati. 'Malashe' = will (it) be available.",
+    "product": "Bricks (Eet)",
+    "category": "Construction Materials",
+    "specifications": {
+      "origin_or_brand": "Kantharai (likely place of origin or brand name)"
+    },
+    "buying_intent": "high — direct availability query",
+    "buyer_persona": "likely a local contractor, builder, or small construction business owner",
+    "emotional_tone": "casual, local dialect, community-familiar tone",
+    "urgency": "moderate to high — availability check suggests active need",
+    "decision_stage": "awareness/consideration — checking availability before committing",
+    "channel_hint": "local B2B or B2C construction supply"
+  },
+  {
+    "raw_query": "100 gsm silver laminate paper roll 48rs per kg ke rate per moradabad or noida ke aas paas ke area me",
+    "script": "Latin",
+    "language": "Hinglish (Hindi in Latin script mixed with English technical and trade terms)",
+    "translated": "100 GSM silver laminate paper roll at the rate of 48 rupees per kg, in the areas around Moradabad or Noida",
+    "product": "Silver Laminate Paper Roll",
+    "category": "Packaging / Paper & Stationery",
+    "specifications": {
+      "gsm": 100,
+      "finish": "Silver Laminate",
+      "form": "Roll"
+    },
+    "price_target_INR_per_kg": 48,
+    "location_preference": ["Moradabad", "Noida", "nearby areas"],
+    "buying_intent": "high — price point and location preference defined",
+    "buyer_persona": "small manufacturer or packaging business, likely sourcing locally to save logistics cost — Moradabad is a known crafts/export hub",
+    "emotional_tone": "budget-conscious, practical, location-sensitive",
+    "urgency": "moderate",
+    "decision_stage": "consideration — shopping for supplier with right price and proximity",
+    "channel_hint": "B2B local supplier / wholesale"
+  },
+  {
+    "raw_query": "double wall corrugated cardboard box 30x20x15 cm 3 ply for fragile items 500 pcs",
+    "script": "Latin",
+    "language": "English",
+    "translated": "N/A — already in English",
+    "product": "Double Wall Corrugated Cardboard Box",
+    "category": "Packaging Materials",
+    "specifications": {
+      "wall_type": "Double Wall",
+      "material": "Corrugated Cardboard",
+      "dimensions_cm": "30x20x15",
+      "ply": 3,
+      "use_case": "Fragile items"
+    },
+    "quantity": 500,
+    "buying_intent": "very high — specs and quantity fully defined",
+    "buyer_persona": "e-commerce seller, logistics/warehousing business, or manufacturer shipping fragile goods",
+    "emotional_tone": "professional, precise, zero emotion — purely functional query",
+    "urgency": "high",
+    "decision_stage": "purchase-ready — all parameters set",
+    "channel_hint": "B2B packaging supplier"
+  },
+  {
+    "raw_query": "Half anna bechana hai",
+    "script": "Latin",
+    "language": "Hinglish — Hindi phrase in Latin script. 'Anna' here likely refers to a coin/currency unit (old Indian paisa system) OR could be a colloquial term for something specific.",
+    "translated": "I want to sell a Half Anna (likely an old/antique coin or possibly a land measurement unit in some regions)",
+    "note": "This is a SELL intent, not a buy intent. 'Bechana hai' = 'want to sell'. 'Half anna' is likely an old British-era Indian coin, placing this in the antiques/numismatics category.",
+    "product": "Half Anna Coin (likely antique/collectible)",
+    "category": "Antiques / Numismatics / Collectibles",
+    "intent_type": "SELL (not buy)",
+    "buying_intent": "N/A — this is a seller query",
+    "seller_intent": "high",
+    "buyer_persona": "individual seller, possibly unaware of digital commerce norms — informal phrasing suggests non-tech-savvy user",
+    "emotional_tone": "casual, matter-of-fact, possibly urgent (wants to liquidate an asset)",
+    "urgency": "unclear",
+    "decision_stage": "seller looking for buyer or platform",
+    "channel_hint": "C2B or C2C resale / antique marketplace"
+  },
+  {
+    "raw_query": "నాకు 500 వాట్ల సోలార్ ప్యానెల్ కావాలి ఇంటి కోసం",
+    "script": "Telugu",
+    "language": "Telugu",
+    "translated": "I need a 500 watt solar panel for my home",
+    "product": "Solar Panel",
+    "category": "Renewable Energy / Home Energy Solutions",
+    "specifications": {
+      "wattage": 500,
+      "use_case": "Residential / Home"
+    },
+    "buying_intent": "high",
+    "buyer_persona": "homeowner looking to adopt solar energy — likely aspirational, cost-saving motivated, eco-conscious or electricity-bill conscious",
+    "emotional_tone": "personal and purposeful — 'for my home' signals ownership and personal investment in the decision",
+    "urgency": "moderate",
+    "decision_stage": "early consideration — knows the wattage needed, likely doing initial market research",
+    "channel_hint": "B2C solar energy retailer or installer"
+  }
+]

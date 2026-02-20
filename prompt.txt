@@ -1,0 +1,45 @@
+I have a small dataset of 10 search queries like the data you can find at ecommerce companies. The queries are just raw conversational sentenses you could say which may hve the intent of searching some prodouct up.
+
+They could be in any language and script, I want you to accurately assess not just the script its written but also the language which the raw request is written in.
+
+This is the dataset:
+"Test Queries
+
+"bhai ek accha sa 43 inch 4K LED smart tv chahiye 20000 ke andar Samsung ya LG",
+"50 rupaye wala chandan agarbatti 20 stick box wholesale 1000 boxes",
+"20000 रुपये से कम में 43 इंच 4K LED स्मार्ट टीवी चाहिए",
+"FLIR E8-XT thermal imaging camera 320x240 IR resolution MSX enhancement -20 to 550 degree range",
+"sonamasoori steam rice 6 months old 1000 to 1100 rupees 50 kg bag wholesaler",
+"કંથરાઈ ઈટ મલશે",
+"100 gsm silver laminate paper roll 48rs per kg ke rate per moradabad or noida ke aas paas ke area me",
+"double wall corrugated cardboard box 30x20x15 cm 3 ply for fragile items 500 pcs",
+"Half anna bechana hai",
+"నాకు 500 వాట్ల సోలార్ ప్యానెల్ కావాలి ఇంటి కోసం",
+
+"
+
+As you can see in the dataset, the requests could be written one in telugu and one in bangla/odia or whatever that is.
+and you could also have something like this , where the request is in the english script(latin) but the request completely uses two languages both english and hindi on there. So you need to be checking for all kinds of cases like this.
+
+If you find the flow to be better in such a way that you first try to translate the overall request into some universal language and then try to go ahead of if you find some other thing better do that also.
+
+What i want you to do with this specific dataet is that I want you to extract as much informaion about the request as possible apart from the product name that it wans which is mandatory. The more information you can extract the better. You can also not just use ISQ or industry specific qualifications but you can also try to extract the buying intent and the emotional and the buyer emotion side of data as well.
+
+I just want the output.json file which has 10 elements in this json because theres 10 requests here as of now.
+
+Query : nike k red running shoes under 5k
+Query 2: 500kg industrial grade sulfuric acid below 15k in ahmedabad
+Sample output :
+[
+{
+"product": "running shoes",
+"brand": "Nike",
+"color": "red",
+"price_upper_limit": 5000,
+},
+{
+"product": "sulfuric acid","category": "chemicals", "material": "industrial grade", "quantity": "500kg", "price_upper_limit": "15000", "location": "Ahmedabad"
+}
+]
+
+this is the sample request and output that im expectng. Please give the output json and ask me if you have any doubts you want me to clarify but I do want it to be quick
